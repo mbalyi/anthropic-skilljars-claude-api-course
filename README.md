@@ -60,6 +60,14 @@ npm run code-execution-files
 | 18 | `pdf-support` | [0018_pdf_support.ts](src/0018_pdf_support.ts) | PDF support + citations | [Multimodal](docs/multimodal.md) |
 | 19 | `prompt-caching` | [0019_prompt_caching.ts](src/0019_prompt_caching.ts) | Prompt caching in action | [Prompt Caching](docs/prompt-caching.md) |
 | 20 | `code-execution-files` | [0020_code_execution_files_api.ts](src/0020_code_execution_files_api.ts) | Code execution tool + Files API | [Code Execution](docs/code-execution.md) |
+| 21 | `mcp-project-setup` | [0021_mcp_project_setup.ts](src/0021_mcp_project_setup.ts) | MCP project setup — client/server handshake over stdio | [MCP](docs/mcp.md) |
+| 22 | `mcp-defining-tools` | [0022_mcp_defining_tools.ts](src/0022_mcp_defining_tools.ts) | Defining tools with MCP — server-side tools called through a Claude agentic loop | [MCP](docs/mcp.md) |
+| 23 | `mcp-inspector` | [0022_mcp_defining_tools_server.ts](src/0022_mcp_defining_tools_server.ts) | The server inspector — verifying a server with the official MCP Inspector, independent of any client code | [MCP](docs/mcp.md) |
+| 24 | `mcp-implementing-a-client` | [0024_mcp_implementing_a_client.ts](src/0024_mcp_implementing_a_client.ts) | Implementing a client — a reusable `MCPClient` wrapper (tools, prompts, resources) | [MCP](docs/mcp.md) |
+| 25 | `mcp-defining-resources` | [0025_mcp_defining_resources.ts](src/0025_mcp_defining_resources.ts) | Defining resources — a static and a templated MCP resource serving this repo's own `docs/` folder | [MCP](docs/mcp.md) |
+| 26 | `mcp-accessing-resources` | [0026_mcp_accessing_resources.ts](src/0026_mcp_accessing_resources.ts) | Accessing resources — an interactive chat REPL that resolves `@filename` mentions into prompt context | [MCP](docs/mcp.md) |
+| 27 | `mcp-defining-prompts` | [0027_mcp_defining_prompts.ts](src/0027_mcp_defining_prompts.ts) | Defining prompts — a server-authored `format` prompt driving the exercise 22 tool-use loop | [MCP](docs/mcp.md) |
+| 28 | `mcp-prompts-in-the-client` | [0028_mcp_prompts_in_the_client.ts](src/0028_mcp_prompts_in_the_client.ts) | Prompts in the client — an interactive chat combining `/command` prompts, `@mention` resources, and tool use | [MCP](docs/mcp.md) |
 
 ## Chapters
 
@@ -78,10 +86,14 @@ on where the current API diverges from what the course teaches:
 | [Multimodal](docs/multimodal.md) | Image support (vision), PDF support, citations across document types |
 | [Prompt Caching](docs/prompt-caching.md) | Cache writes/reads, TTLs, verifying hits from real usage stats |
 | [Code Execution & Files API](docs/code-execution.md) | The code execution sandbox, file upload/download, container reuse |
+| [MCP](docs/mcp.md) | Model Context Protocol — client/server setup over stdio, tools, resources, prompts |
 
-*(This repo doesn't cover MCP — the Skilljar course this is based on
-doesn't include an MCP module. The chapters above track what's actually
-implemented here.)*
+*(The Skilljar course this repo is based on doesn't include an MCP module —
+these exercises follow the separate DeepLearning.AI/Anthropic course
+["MCP: Build Rich-Context AI Apps with Anthropic"](https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/),
+reimplemented in TypeScript against the
+[`@modelcontextprotocol/sdk`](https://github.com/modelcontextprotocol/typescript-sdk)
+the same way the rest of this repo follows the Anthropic API course.)*
 
 ## Project structure
 

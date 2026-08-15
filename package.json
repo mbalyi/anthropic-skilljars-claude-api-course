@@ -24,7 +24,17 @@
     "image-support": "tsx src/0017_image_support.ts",
     "pdf-support": "tsx src/0018_pdf_support.ts",
     "prompt-caching": "tsx src/0019_prompt_caching.ts",
-    "code-execution-files": "tsx src/0020_code_execution_files_api.ts"
+    "code-execution-files": "tsx src/0020_code_execution_files_api.ts",
+    "mcp-project-setup": "tsx src/0021_mcp_project_setup.ts",
+    "mcp-defining-tools": "tsx src/0022_mcp_defining_tools.ts",
+    "mcp-inspector": "mcp-inspector --web node_modules/.bin/tsx src/0022_mcp_defining_tools_server.ts",
+    "mcp-inspector-resources": "mcp-inspector --web node_modules/.bin/tsx src/0025_mcp_defining_resources_server.ts",
+    "mcp-inspector-prompts": "mcp-inspector --web node_modules/.bin/tsx src/0027_mcp_defining_prompts_server.ts",
+    "mcp-implementing-a-client": "tsx src/0024_mcp_implementing_a_client.ts",
+    "mcp-defining-resources": "tsx src/0025_mcp_defining_resources.ts",
+    "mcp-accessing-resources": "tsx src/0026_mcp_accessing_resources.ts",
+    "mcp-defining-prompts": "tsx src/0027_mcp_defining_prompts.ts",
+    "mcp-prompts-in-the-client": "tsx src/0028_mcp_prompts_in_the_client.ts"
   },
   "type": "module",
   "keywords": [],
@@ -32,9 +42,12 @@
   "license": "ISC",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.116.0",
-    "dotenv": "^17.4.2"
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@modelcontextprotocol/inspector": "^2.2.0",
     "@types/node": "^26.2.0",
     "tsx": "^4.23.12",
     "typescript": "^7.0.2"
