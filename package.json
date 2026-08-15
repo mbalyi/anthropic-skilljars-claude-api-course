@@ -1,0 +1,42 @@
+{
+  "name": "anthropic-course",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "request": "tsx src/0001_request.ts",
+    "multi-turn": "tsx src/0002_multi_turn.ts",
+    "chat": "tsx src/0003_chat.ts",
+    "system-prompts": "tsx src/0004_system_prompts.ts",
+    "system-prompt-exercise": "tsx src/0005_system_prompt_exercise.ts",
+    "streaming": "tsx src/0006_streaming.ts",
+    "structured-data": "tsx src/0007_structured_data.ts",
+    "prompt-evals": "tsx src/0008_prompt_evals.ts",
+    "prompt-engineering": "tsx src/0009_prompt_engineering.ts",
+    "tool-functions": "tsx src/0010_tool_functions.ts",
+    "fine-grained-tool-calling": "tsx src/0011_fine_grained_tool_calling.ts",
+    "text-edit-tool": "tsx src/0012_text_edit_tool.ts",
+    "web-search-tool": "tsx src/0013_web_search_tool.ts",
+    "text-chunking": "tsx src/0014_text_chunking_strategies.ts",
+    "multi-index-rag": "tsx src/0015_multi_index_rag_pipeline.ts",
+    "extended-thinking": "tsx src/0016_extended_thinking.ts",
+    "image-support": "tsx src/0017_image_support.ts",
+    "pdf-support": "tsx src/0018_pdf_support.ts",
+    "prompt-caching": "tsx src/0019_prompt_caching.ts",
+    "code-execution-files": "tsx src/0020_code_execution_files_api.ts"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.116.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
