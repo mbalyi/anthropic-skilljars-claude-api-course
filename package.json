@@ -34,7 +34,12 @@
     "mcp-defining-resources": "tsx src/0025_mcp_defining_resources.ts",
     "mcp-accessing-resources": "tsx src/0026_mcp_accessing_resources.ts",
     "mcp-defining-prompts": "tsx src/0027_mcp_defining_prompts.ts",
-    "mcp-prompts-in-the-client": "tsx src/0028_mcp_prompts_in_the_client.ts"
+    "mcp-prompts-in-the-client": "tsx src/0028_mcp_prompts_in_the_client.ts",
+    "parallelization-workflow": "tsx src/0029_parallelization_workflow.ts",
+    "chaining-workflow": "tsx src/0030_chaining_workflow.ts",
+    "routing-workflow": "tsx src/0031_routing_workflow.ts",
+    "agents-and-tools": "tsx src/0032_agents_and_tools.ts",
+    "environment-inspection": "tsx src/0033_environment_inspection.ts"
   },
   "type": "module",
   "keywords": [],

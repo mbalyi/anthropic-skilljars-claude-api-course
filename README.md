@@ -68,6 +68,11 @@ npm run code-execution-files
 | 26 | `mcp-accessing-resources` | [0026_mcp_accessing_resources.ts](src/0026_mcp_accessing_resources.ts) | Accessing resources — an interactive chat REPL that resolves `@filename` mentions into prompt context | [MCP](docs/mcp.md) |
 | 27 | `mcp-defining-prompts` | [0027_mcp_defining_prompts.ts](src/0027_mcp_defining_prompts.ts) | Defining prompts — a server-authored `format` prompt driving the exercise 22 tool-use loop | [MCP](docs/mcp.md) |
 | 28 | `mcp-prompts-in-the-client` | [0028_mcp_prompts_in_the_client.ts](src/0028_mcp_prompts_in_the_client.ts) | Prompts in the client — an interactive chat combining `/command` prompts, `@mention` resources, and tool use | [MCP](docs/mcp.md) |
+| 29 | `parallelization-workflow` | [0029_parallelization_workflow.ts](src/0029_parallelization_workflow.ts) | Parallelization workflows — grading a chapter doc against 4 independent criteria concurrently, then aggregating | [Agents and Workflows](docs/agents-and-workflows.md) |
+| 30 | `chaining-workflow` | [0030_chaining_workflow.ts](src/0030_chaining_workflow.ts) | Chaining workflows — generate a pitch, code-check it, chain a targeted revision if it violates a constraint | [Agents and Workflows](docs/agents-and-workflows.md) |
+| 31 | `routing-workflow` | [0031_routing_workflow.ts](src/0031_routing_workflow.ts) | Routing workflows — classify a question into 1 of 11 chapters, then answer using only that chapter | [Agents and Workflows](docs/agents-and-workflows.md) |
+| 32 | `agents-and-tools` | [0032_agents_and_tools.ts](src/0032_agents_and_tools.ts) | Agents and tools — abstract list/read/search tools combined to solve an underspecified goal | [Agents and Workflows](docs/agents-and-workflows.md) |
+| 33 | `environment-inspection` | [0033_environment_inspection.ts](src/0033_environment_inspection.ts) | Environment inspection — an agent that verifies its own fix with a real `tsc` run instead of assuming | [Agents and Workflows](docs/agents-and-workflows.md) |
 
 ## Chapters
 
@@ -87,6 +92,7 @@ on where the current API diverges from what the course teaches:
 | [Prompt Caching](docs/prompt-caching.md) | Cache writes/reads, TTLs, verifying hits from real usage stats |
 | [Code Execution & Files API](docs/code-execution.md) | The code execution sandbox, file upload/download, container reuse |
 | [MCP](docs/mcp.md) | Model Context Protocol — client/server setup over stdio, tools, resources, prompts |
+| [Agents and Workflows](docs/agents-and-workflows.md) | Evaluator-optimizer, parallelization, chaining, routing, agents+tools, environment inspection, workflows vs. agents |
 
 *(The Skilljar course this repo is based on doesn't include an MCP module —
 these exercises follow the separate DeepLearning.AI/Anthropic course
